@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adibaba Studio - Graphic Design & Digital Services</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f8f8f8;
+        }
+        header {
+            background: #222;
+            color: white;
+            padding: 20px;
+        }
+        nav ul {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: #0a74da;
+            color: white;
+        }
+        .btn {
+            display: inline-block;
+            background: #fff;
+            color: #0a74da;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        .service-section {
+            padding: 50px 20px;
+            background: white;
+            margin-bottom: 10px;
+        }
+        .service-section.bg-gray {
+            background: #efefef;
+        }
+        .features ul {
+            list-style: square;
+            padding-left: 20px;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #222;
+            color: white;
+        }
+        footer a {
+            color: #00aaff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Adibaba Studio</h1>
+    <nav>
+        <ul>
+            <li><a href="#stationary">Stationary & Printing</a></li>
+            <li><a href="#designing">Graphic Designing</a></li>
+            <li><a href="#digital">Digital Applications</a></li>
+            <li><a href="#contact">Wasiliana Nasi</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Huduma za Ubunifu na Dijitali Chini ya Paa Moja!</h1>
+    <p>Adibaba Studio tunakuletea Stationary, Ubunifu, na Maombi ya Mtandaoni kwa urahisi.</p>
+    <a href="#contact" class="btn">Anza Mradi Wako Leo</a>
+</section>
+
+<section id="stationary" class="service-section">
+    <h2>Stationary & Printing</h2>
+    <p>Tunatoa vifaa bora vya Stationary na huduma za uchapishaji wa hali ya juu kwa ajili ya biashara na matumizi binafsi.</p>
+    <div class="features">
+        <ul>
+            <li>Uchapishaji wa Risiti, Kadi za Biashara</li>
+            <li>Vitabu vya Noda (Notebooks) na Filing</li>
+            <li>Copy, Laminating na Binding</li>
+        </ul>
+    </div>
+</section>
+
+<section id="designing" class="service-section bg-gray">
+    <h2>Graphic Designing 🎨</h2>
+    <p>Badilisha mawazo yako kuwa miundo ya kuvutia. Tunawezesha biashara yako kuonekana kitaalamu.</p>
+    <div class="features">
+        <ul>
+            <li>Logo na Branding</li>
+            <li>Matangazo (Posters) na Vipeperushi (Flyers)</li>
+            <li>Ubunifu wa Tovuti (Web Layout)</li>
+        </ul>
+    </div>
+</section>
+
+<section id="digital" class="service-section">
+    <h2>Digital Applications & Online Services</h2>
+    <p>Tunakusaidia kupata huduma mbalimbali za Serikali na Taasisi mtandaoni kwa haraka na usahihi:</p>
+    <div class="features">
+        <ul>
+            <li>Vyeti vya Kuzaliwa & Vyeti vya Kifo – Kujaza na Kuwasilisha Maombi</li>
+            <li>Maombi ya Ajira – Kujaza Fomu na Kufuatilia Utumaji</li>
+            <li>E-mail na Kufungua Akaunti za Mtandaoni</li>
+        </ul>
+    </div>
+</section>
+
+<footer id="contact">
+    <h2>Wasiliana Nasi</h2>
+    <p>Simu: +255 757 485 775 | Barua Pepe: adibabaphotostudio@gmail.com</p>
+    <div class="social-links">
+        <a href="#">Facebook</a> | 
+        <a href="#">Instagram</a>
+    </div>
+</footer>
+
+</body>
+</html>
